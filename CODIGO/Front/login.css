@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+
+    font-family: "Segoe UI", Arial, sans-serif;
+
+    /* Tema azul inspirado no Confiança */
+    background: linear-gradient(135deg, #001a40, #0047ab, #008cff);
+
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+
+    width: 400px;
+
+    background: rgba(0, 20, 55, 0.92);
+
+    padding: 40px;
+
+    border-radius: 18px;
+
+    border: 2px solid rgba(255, 255, 255, 0.12);
+
+    box-shadow: 0 0 35px rgba(0, 123, 255, 0.35);
+}
+
+h2 {
+
+    color: white;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    font-size: 32px;
+
+    text-transform: uppercase;
+
+    letter-spacing: 1px;
+}
+
+form {
+
+    display: flex;
+
+    flex-direction: column;
+}
+
+label {
+
+    color: #dbe9ff;
+
+    margin-bottom: 8px;
+
+    font-size: 15px;
+
+    font-weight: 500;
+}
+
+input[type="email"],
+input[type="password"] {
+
+    width: 100%;
+
+    padding: 13px;
+
+    margin-bottom: 20px;
+
+    border: 1px solid rgba(255,255,255,0.08);
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: white;
+
+    outline: none;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus {
+
+    border: 1px solid #4da3ff;
+
+    box-shadow: 0 0 12px rgba(0,123,255,0.45);
+
+    background: rgba(255,255,255,0.12);
+}
+
+input[type="submit"] {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, #0056d6, #008cff);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    margin-top: 10px;
+
+    letter-spacing: 0.5px;
+}
+
+input[type="submit"]:hover {
+
+    background: linear-gradient(90deg, #007bff, #33a1ff);
+
+    transform: scale(1.03);
+
+    box-shadow: 0 0 15px rgba(0,123,255,0.5);
+}
+
+#Logout {
+
+    width: 100%;
+
+    padding: 14px;
+
+    margin-top: 15px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: linear-gradient(90deg, #222, #444);
+
+    color: white;
+
+    font-size: 16px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#Logout:hover {
+
+    background: linear-gradient(90deg, #444, #666);
+
+    transform: scale(1.03);
+}
+
+#resposta {
+
+    margin-top: 20px;
+
+    color: #dbe9ff;
+
+    text-align: center;
+
+    font-size: 15px;
+}
+
+::placeholder {
+
+    color: rgba(255, 255, 255, 0.5);
+}
